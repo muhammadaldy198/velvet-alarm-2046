@@ -38,7 +38,8 @@ class TestEntry(unittest.TestCase):
         result = main.generate_excuse()
         self.assertEqual(
             result,
-            "My skeleton tried to leave without me and I had to wrestle it back into bed"
+            "My skeleton left for work at 6:40 without me, so I spent an hour "
+            "wrestling it back into bed while my pillow took notes"
         )
     
     def test_main_creates_output_file(self):

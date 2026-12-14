@@ -72,13 +72,18 @@ def generate_excuse():
         "The coffee maker achieved consciousness and refuses to enable my 'unhealthy dependence'"
     ]
     
-    # Winner: Most specific moment, most visceral, freshest angle
+    # Revision pass: sharpen the winner with a concrete time, a visual
+    # struggle, and a closing twist that explains the lateness outright.
     # "My skeleton tried to leave without me" wins on:
     # - Specific physical comedy (body horror lite)
     # - Active wrestling scene (visual)
     # - Fresh take (not about alarm/snooze)
-    # - Implies the bed won the fight
-    winner = "My skeleton tried to leave without me and I had to wrestle it back into bed"
+    # - The alarm loses to anatomy, so the excuse feels inevitable
+    winner = (
+        "My skeleton left for work at 6:40 without me, so I spent an hour "
+        "wrestling it back into bed while my pillow took notes"
+    )
+    assert "\n" not in winner and len(winner) < 200
     
     # Runner-up: Strong second for surreal negotiation comedy
     runner_up = "My bed achieved sentience at 3 AM and we've been negotiating my release ever since"
